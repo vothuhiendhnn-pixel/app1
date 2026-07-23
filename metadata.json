@@ -1,0 +1,8 @@
+{
+  "name": "Easy English - Ms Hien",
+  "description": "Ứng dụng trợ lý học tập thông minh, thân thiện giúp học sinh Lớp 4 học từ vựng Tiếng Anh Sách giáo khoa Global Success.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
